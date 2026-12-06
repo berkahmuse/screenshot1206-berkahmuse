@@ -1,10 +1,10 @@
 # screenshot1206-berkahmuse
 
-![make.fun](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41.svg)
-![rank](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/berkahmuse/screenshot1206-berkahmuse/rank.svg)
-![reward](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/berkahmuse/screenshot1206-berkahmuse/reward.svg)
+[![make.fun · u-mfnakmal-funniest-screenshot-on-your-phone-69321c41](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41.svg)](https://make.fun/bounty/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-funniest-screenshot-on-your-phone-69321c41)
+[![rank](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/berkahmuse/screenshot1206-berkahmuse/rank.svg)](https://make.fun/bounty/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-funniest-screenshot-on-your-phone-69321c41)
+[![reward](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/berkahmuse/screenshot1206-berkahmuse/reward.svg)](https://make.fun/bounty/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-funniest-screenshot-on-your-phone-69321c41)
 
-Bounty: https://make.fun/c/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41
+Bounty: https://make.fun/bounty/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41
 
 Entry for "Funniest Screenshot On Your Phone": a 3:07 AM lock screen where the food-delivery driver arrived, waited, and left with a cheerful 'Enjoy your meal!' (@berkahmuse).
 
